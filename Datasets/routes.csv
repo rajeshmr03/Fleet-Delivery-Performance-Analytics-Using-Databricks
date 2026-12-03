@@ -1,0 +1,26 @@
+route_id,origin_hub_id,origin_hub_name,destination_city,distance_km,route_type,standard_hours
+R001,H01,Delhi,Gurugram,32,CITY,3.0
+R002,H01,Delhi,Noida,28,city,2.8
+R003,H01,Delhi,Jaipur,280, INTERCITY ,8.8
+R004,H01,Delhi,Chandigarh,250,INTERCITY,8.2
+R005,H01, Delhi ,Lucknow,-5,INTERCITY,14.5
+R006,H01, Delhi ,Agra,230,intercity,7.8
+R007,H01,Delhi,MEERUT,70,CITY,4.7
+R008,H01,Delhi, Dehradun ,245,INTERCITY,8.1
+R009,H02,Mumbai,Thane,25,CITY,2.6
+R010,H02,Mumbai,Navi Mumbai,30,CITY,2.9
+R011,H02,Mumbai,Pune,150,INTERCITY,6.1
+R012,H02,MUMBAI,Nashik,170,intercity,6.5
+R013,H02,Mumbai,Surat,280,INTERCITY,8.8
+R014,H02, Mumbai ,Kolhapur,375,INTERCITY,10.8
+R015,H02,Mumbai,Aurangabad,335,INTERCITY,10.0
+R016,H02,Mumbai, Vasai ,50,CITY,3.8
+R017,H03,Bengaluru,Mysuru,145,INTERCITY,6.0
+R018,H03,Bengaluru,Hosur,40,CITY,3.3
+R019,H03,BENGALURU,Tumakuru,70,CITY,4.7
+R020,H03,Bengaluru,Mangaluru,350,INTERCITY,10.3
+R021,H03,Bengaluru, Hubballi ,410,INTERCITY,0
+R022,H03, Bengaluru ,Chennai,350,INTERCITY,10.3
+R023,H03,Bengaluru,Kochi,550,INTERCITY,14.5
+R024,H03,Bengaluru,Hyderabad,570,AIR,14.9
+R024,H03,Bengaluru,Hyderabad,570,AIR,14.9
